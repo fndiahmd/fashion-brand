@@ -1,4 +1,4 @@
-# NOIRVÉ Fashion Store
+# FOGENZY Fashion Store
 
 Laravel 12 + Bootstrap 5 e-commerce platform dengan desain premium fashion brand.
 
